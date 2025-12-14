@@ -117,6 +117,15 @@ The frontend application will be available at: **http://localhost:3000**
 
 ---
 
+## Screenshots 
+  # Costumer Activity
+  <img width="1024" height="1024" alt="ChatGPT Image Dec 14, 2025, 08_55_42 PM" src="https://github.com/user-attachments/assets/9793b3bd-5a32-4742-a873-34cb8fe6769f" />
+  <img width="1024" height="1024" alt="ChatGPT Image Dec 14, 2025, 08_52_15 PM" src="https://github.com/user-attachments/assets/f77ca15e-a443-4515-9677-19b17cdc2707" />
+
+  # Admin Portal
+  <img width="1536" height="1024" alt="ChatGPT Image Dec 14, 2025, 09_05_30 PM" src="https://github.com/user-attachments/assets/ed35634c-0af4-4d09-b9e2-154c270c0e5f" />
+
+
 ## 📌 Notes
 
 - Ensure MongoDB is running before starting the backend
